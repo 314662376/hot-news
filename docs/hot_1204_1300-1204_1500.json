@@ -1,0 +1,164 @@
+{
+  "window": [
+    "2026-12-04 13:00:00",
+    "2026-12-04 15:00:59"
+  ],
+  "heading": "财经时段热点 TOP5",
+  "keywords": null,
+  "rows": [
+    {
+      "heat_raw": 6.279999999999999,
+      "impact_raw": 20.1,
+      "n_src": 1,
+      "srcs": [
+        "东财"
+      ],
+      "n_items": 1,
+      "buzz": 44,
+      "flag": 0,
+      "title": "黄仁勋接受美国国会问询累计约15小时 英伟达回应",
+      "text": "【黄仁勋接受美国国会问询累计约15小时 英伟达回应】12月4日，英伟达就黄仁勋接受美国国会问询一事回应界面新闻称，黄仁勋本周接受了总时长约15小时的问询，公司总法律顾问Tim Teter另提供了10小时证词。英伟达表示，黄仁勋在问询中称，公司始终遵守出口管制法规，并已采取多项新举措。",
+      "time": "2026-12-04 14:34:12",
+      "secs": [
+        "英伟达(NVDA) -8.74%"
+      ],
+      "secs_raw": [
+        "105.NVDA",
+        "90.BK1161"
+      ],
+      "tags": [],
+      "kw": [
+        "问询",
+        "出口管制"
+      ],
+      "dir": "利空",
+      "url": "https://finance.eastmoney.com/a/202612043947607645.html",
+      "recap": false,
+      "rel_title": false,
+      "is_search": false,
+      "heat": 89.7,
+      "impact": 71.8,
+      "score": 81.6
+    },
+    {
+      "heat_raw": 7.0,
+      "impact_raw": 0.0,
+      "n_src": 1,
+      "srcs": [
+        "东财"
+      ],
+      "n_items": 1,
+      "buzz": 1029,
+      "flag": 0,
+      "title": "尾盘多只宽基ETF再度放量 沪深300ETF华泰柏瑞10分钟成交超50亿",
+      "text": "【尾盘多只宽基ETF再度放量 沪深300ETF华泰柏瑞10分钟成交超50亿】尾盘多只宽基ETF再度放量，截至发稿，沪深300ETF华泰柏瑞（510300）10分钟成交超50亿，沪深300ETF易方达（510310）10分钟内成交超40亿，科创50ETF易方达（588080）10分钟内成交超33亿。",
+      "time": "2026-12-04 14:55:19",
+      "secs": [],
+      "secs_raw": [
+        "1.510300",
+        "1.510310"
+      ],
+      "tags": [],
+      "kw": [],
+      "dir": "利好",
+      "url": "https://finance.eastmoney.com/a/202612043947623650.html",
+      "recap": false,
+      "rel_title": false,
+      "is_search": false,
+      "heat": 100.0,
+      "impact": 0.0,
+      "score": 55.0
+    },
+    {
+      "heat_raw": 1.0,
+      "impact_raw": 28.0,
+      "n_src": 1,
+      "srcs": [
+        "同花顺"
+      ],
+      "n_items": 1,
+      "buzz": 0,
+      "flag": 0,
+      "title": "非农数据公布后，交易员削减对美联储加息的押注",
+      "text": "非农数据公布后，交易员削减对美联储加息的押注。",
+      "time": "2026-12-04 13:33:31",
+      "secs": [],
+      "secs_raw": [],
+      "tags": [],
+      "kw": [
+        "美联储",
+        "加息",
+        "非农"
+      ],
+      "dir": "中性",
+      "url": "https://news.10jqka.com.cn/20261204/c682572109.shtml",
+      "recap": false,
+      "rel_title": false,
+      "is_search": false,
+      "heat": 14.3,
+      "impact": 100.0,
+      "score": 52.9
+    },
+    {
+      "heat_raw": 6.16,
+      "impact_raw": 0.0,
+      "n_src": 1,
+      "srcs": [
+        "东财"
+      ],
+      "n_items": 1,
+      "buzz": 43,
+      "flag": 0,
+      "title": "部分宽基ETF尾盘成交激增 科创50ETF易方达成交超100亿",
+      "text": "【部分宽基ETF尾盘成交激增 科创50ETF易方达成交超100亿】部分宽基ETF尾盘成交激增，科创50ETF易方达（588080）目前成交超100亿，已超昨日4倍，沪深300ETF易方达（510310）、沪深300ETF华泰柏瑞(510300)等均明显放量。",
+      "time": "2026-12-04 14:53:02",
+      "secs": [],
+      "secs_raw": [
+        "1.588080",
+        "150.588080"
+      ],
+      "tags": [],
+      "kw": [],
+      "dir": "利好",
+      "url": "https://finance.eastmoney.com/a/202612043947622424.html",
+      "recap": false,
+      "rel_title": false,
+      "is_search": false,
+      "heat": 88.0,
+      "impact": 0.0,
+      "score": 48.4
+    },
+    {
+      "heat_raw": 7.0,
+      "impact_raw": 1.626,
+      "n_src": 1,
+      "srcs": [
+        "东财"
+      ],
+      "n_items": 1,
+      "buzz": 2819,
+      "flag": 0,
+      "title": "A股三大指数收跌 成交额超两万亿 白酒与银行板块逆市上涨",
+      "text": "【收盘播报】沪指跌1.24%，深证成指跌3.03%，创业板指跌4.48%。成交额超2万亿，白酒、核电、银行逆市上涨，电子化学品、元件、非金属材料、电池、能源金属、化学制品板块跌幅居前。",
+      "time": "2026-12-04 15:00:05",
+      "secs": [
+        "白酒Ⅱ +2.13%",
+        "白酒Ⅲ +2.13%"
+      ],
+      "secs_raw": [
+        "90.BK1277",
+        "90.BK1575"
+      ],
+      "tags": [],
+      "kw": [],
+      "dir": "中性",
+      "url": "https://finance.eastmoney.com/a/202612043947625953.html",
+      "recap": true,
+      "rel_title": false,
+      "is_search": false,
+      "heat": 100.0,
+      "impact": 5.8,
+      "score": 43.2
+    }
+  ]
+}
